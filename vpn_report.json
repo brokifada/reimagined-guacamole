@@ -1,7 +1,7 @@
 {
   "countries": {
     "AE": {
-      "count": 4,
+      "count": 2,
       "flag": "🇦🇪",
       "name": "United Arab Emirates"
     },
@@ -19,10 +19,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&security=none&type=ws&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 2",
-      "latency_ms": 177,
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 2",
+      "latency_ms": 251,
       "name": "🇦🇪 United Arab Emirates | Oracle 2",
-      "speed_kbps": 543.2
+      "speed_kbps": 360.4
     },
     {
       "country": "United Arab Emirates",
@@ -30,32 +30,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 1",
-      "latency_ms": 1197,
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&host=uae.unixzone.us&path=/&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 1",
+      "latency_ms": 263,
       "name": "🇦🇪 United Arab Emirates | Oracle 1",
-      "speed_kbps": 553.4
-    },
-    {
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "exit_ip": "84.235.244.108",
-      "flag": "🇦🇪",
-      "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&security=none&sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=%2F#🌍 Unknown | Unknown 248",
-      "latency_ms": 1198,
-      "name": "🌍 Unknown | Unknown 248",
-      "speed_kbps": 479.7
-    },
-    {
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "exit_ip": "84.235.244.108",
-      "flag": "🇦🇪",
-      "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&type=ws&path=%2F#🇦🇪 United Arab Emirates | Oracle 3",
-      "latency_ms": 1251,
-      "name": "🇦🇪 United Arab Emirates | Oracle 3",
-      "speed_kbps": 556.3
+      "speed_kbps": 384.8
     },
     {
       "country": "Saudi Arabia",
@@ -64,13 +42,13 @@
       "flag": "🌍",
       "isp": "Oracle",
       "key": "vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🌍 Saudi Arabia | Oracle 1",
-      "latency_ms": 184,
+      "latency_ms": 210,
       "name": "🌍 Saudi Arabia | Oracle 1",
-      "speed_kbps": 769.6
+      "speed_kbps": 573.1
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-11-28 22:26:25",
-  "total_checked": 6,
-  "working_count": 5
+  "timestamp": "2026-11-29 06:18:07",
+  "total_checked": 3,
+  "working_count": 3
 }
