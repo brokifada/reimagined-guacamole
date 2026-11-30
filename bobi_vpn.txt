@@ -1,0 +1,9 @@
+#profile-update-interval: 1
+#profile-title: 🐶BobiVPN🐶
+#subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
+#support-url: https://bobivpn.netlify.app/
+#profile-web-page-url: https://bobivpn.netlify.app/
+#announce: base64:8J+QtiBCb2JpVlBOIOKAlCDQkdGL0YHRgtGA0YvQuSDQuCDQndCw0LTRkdC20L3Ri9C5CvCfko4g0J/RgNC10LzQuNGD0Lwg0LrQsNGH0LXRgdGC0LLQviDQsdC10YHQv9C70LDRgtC90L4=
+
+vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#🇸🇪 Sweden | Cloudflare, 1
+vless://9a3d767f-b85b-029a-819c-ae31daf2a84d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=edge#🇸🇪 Sweden | Cloudflare, 2
