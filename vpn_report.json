@@ -1,7 +1,17 @@
 {
   "countries": {
+    "AE": {
+      "count": 3,
+      "flag": "🇦🇪",
+      "name": "United Arab Emirates"
+    },
+    "NL": {
+      "count": 1,
+      "flag": "🇳🇱",
+      "name": "The Netherlands"
+    },
     "SE": {
-      "count": 2,
+      "count": 22,
       "flag": "🇸🇪",
       "name": "Sweden"
     }
@@ -9,15 +19,15 @@
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
   "keys": [
     {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "104.28.225.221",
-      "flag": "🇸🇪",
-      "isp": "Cloudflare,",
-      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#🇸🇪 Sweden | Cloudflare, 2",
-      "latency_ms": 176,
-      "name": "🇸🇪 Sweden | Cloudflare, 2",
-      "speed_kbps": 793.7
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "exit_ip": "2.59.183.167",
+      "flag": "🇳🇱",
+      "isp": "Serva ONE LTD",
+      "key": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.samsung.com&fp=chrome&sid=a1b2c3d4&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4#🇳🇱 The Netherlands | Serva ONE LTD 3",
+      "latency_ms": 93,
+      "name": "🇳🇱 The Netherlands | Serva ONE LTD ",
+      "speed_kbps": 1172.4
     },
     {
       "country": "Sweden",
@@ -25,14 +35,278 @@
       "exit_ip": "104.28.225.221",
       "flag": "🇸🇪",
       "isp": "Cloudflare,",
-      "key": "vless://9a3d767f-b85b-029a-819c-ae31daf2a84d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=edge#🇸🇪 Sweden | Cloudflare, 1",
-      "latency_ms": 186,
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=firefox#🇸🇪 Sweden | Cloudflare, 2",
+      "latency_ms": 128,
+      "name": "🇸🇪 Sweden | Cloudflare, 2",
+      "speed_kbps": 1132.4
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc&encryption=none#🇸🇪 Sweden | Cloudflare, 5",
+      "latency_ms": 129,
+      "name": "🇸🇪 Sweden | Cloudflare, 5",
+      "speed_kbps": 1157.5
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=firefox#🇸🇪 Sweden | Cloudflare, 13",
+      "latency_ms": 130,
+      "name": "🇸🇪 Sweden | Cloudflare, 13",
+      "speed_kbps": 1117.6
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=random#🇸🇪 Sweden | Cloudflare, 7",
+      "latency_ms": 133,
+      "name": "🇸🇪 Sweden | Cloudflare, 7",
+      "speed_kbps": 1114.1
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=firefox#🇸🇪 Sweden | Cloudflare, 19",
+      "latency_ms": 134,
+      "name": "🇸🇪 Sweden | Cloudflare, 19",
+      "speed_kbps": 1117.2
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=safari#🇸🇪 Sweden | Cloudflare, 20",
+      "latency_ms": 136,
+      "name": "🇸🇪 Sweden | Cloudflare, 20",
+      "speed_kbps": 1130.3
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&encryption=none&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=ios#🇸🇪 Sweden | Cloudflare, 12",
+      "latency_ms": 138,
+      "name": "🇸🇪 Sweden | Cloudflare, 12",
+      "speed_kbps": 1093.3
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#🇸🇪 Sweden | Cloudflare, 15",
+      "latency_ms": 141,
+      "name": "🇸🇪 Sweden | Cloudflare, 15",
+      "speed_kbps": 1145.1
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#🇸🇪 Sweden | Cloudflare, 3",
+      "latency_ms": 144,
+      "name": "🇸🇪 Sweden | Cloudflare, 3",
+      "speed_kbps": 1049.0
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=ios#🇸🇪 Sweden | Cloudflare, 11",
+      "latency_ms": 147,
+      "name": "🇸🇪 Sweden | Cloudflare, 11",
+      "speed_kbps": 1121.4
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=ios#🇸🇪 Sweden | Cloudflare, 10",
+      "latency_ms": 151,
+      "name": "🇸🇪 Sweden | Cloudflare, 10",
+      "speed_kbps": 1132.9
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=ios#🇸🇪 Sweden | Cloudflare, 18",
+      "latency_ms": 156,
+      "name": "🇸🇪 Sweden | Cloudflare, 18",
+      "speed_kbps": 1131.0
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=safari#🇸🇪 Sweden | Cloudflare, 8",
+      "latency_ms": 160,
+      "name": "🇸🇪 Sweden | Cloudflare, 8",
+      "speed_kbps": 1079.1
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&encryption=none&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=firefox#🇸🇪 Sweden | Cloudflare, 14",
+      "latency_ms": 161,
+      "name": "🇸🇪 Sweden | Cloudflare, 14",
+      "speed_kbps": 1116.2
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?fp=firefox&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc#🇸🇪 Sweden | Cloudflare, 21",
+      "latency_ms": 166,
+      "name": "🇸🇪 Sweden | Cloudflare, 21",
+      "speed_kbps": 1148.6
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=random#🇸🇪 Sweden | Cloudflare, 17",
+      "latency_ms": 177,
+      "name": "🇸🇪 Sweden | Cloudflare, 17",
+      "speed_kbps": 1106.0
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://d67f39d6-0838-029a-b945-bbae3335e332@201.24.122.43:443?security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=random#🇸🇪 Sweden | Cloudflare, 1",
+      "latency_ms": 181,
       "name": "🇸🇪 Sweden | Cloudflare, 1",
-      "speed_kbps": 764.4
+      "speed_kbps": 1091.1
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&encryption=none&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=safari#🇸🇪 Sweden | Cloudflare, 4",
+      "latency_ms": 184,
+      "name": "🇸🇪 Sweden | Cloudflare, 4",
+      "speed_kbps": 1103.8
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "104.28.225.221",
+      "flag": "🇸🇪",
+      "isp": "Cloudflare,",
+      "key": "vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?alpn=h2&encryption=none&security=tls&serviceName=grpc&sni=gr.convexia.net&type=grpc&fp=random#🇸🇪 Sweden | Cloudflare, 16",
+      "latency_ms": 186,
+      "name": "🇸🇪 Sweden | Cloudflare, 16",
+      "speed_kbps": 1145.6
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "136.148.211.30",
+      "flag": "🇸🇪",
+      "isp": "Hostup AB",
+      "key": "vless://89424034-d8de-4173-98b6-ef0a85b8c98f@85.117.240.159:443?encryption=none&fp=firefox&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&security=reality&sid=7a1d77c38b46e553&sni=f3bca5t.se5.h1clayd.shop&type=tcp#🇸🇪 Sweden | Hostup AB 1",
+      "latency_ms": 115,
+      "name": "🇸🇪 Sweden | Hostup AB 1",
+      "speed_kbps": 333.1
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "136.148.211.30",
+      "flag": "🇸🇪",
+      "isp": "Hostup AB",
+      "key": "vless://89424034-d8de-4173-98b6-ef0a85b8c98f@f1a8d9g.se5.h1clayd.shop:443?encryption=none&type=grpc&security=reality&sni=f1a8d9g.se5.h1clayd.shop&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&fp=firefox&spx=%2F&serviceName=5cf02f416c89#🇸🇪 Sweden | Hostup AB 3",
+      "latency_ms": 124,
+      "name": "🇸🇪 Sweden | Hostup AB 3",
+      "speed_kbps": 204.3
+    },
+    {
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "136.148.211.30",
+      "flag": "🇸🇪",
+      "isp": "Hostup AB",
+      "key": "vless://89424034-d8de-4173-98b6-ef0a85b8c98f@f3bca5t.se5.h1clayd.shop:443?type=tcp&security=reality&fp=firefox&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&sid=7a1d77c38b46e553&sni=f3bca5t.se5.h1clayd.shop#🇸🇪 Sweden | Hostup AB 2",
+      "latency_ms": 189,
+      "name": "🇸🇪 Sweden | Hostup AB 2",
+      "speed_kbps": 328.6
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "exit_ip": "84.235.244.108",
+      "flag": "🇦🇪",
+      "isp": "Oracle",
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 2",
+      "latency_ms": 191,
+      "name": "🇦🇪 United Arab Emirates | Oracle 2",
+      "speed_kbps": 462.6
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "exit_ip": "84.235.244.108",
+      "flag": "🇦🇪",
+      "isp": "Oracle",
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 1",
+      "latency_ms": 195,
+      "name": "🇦🇪 United Arab Emirates | Oracle 1",
+      "speed_kbps": 494.6
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "exit_ip": "84.235.244.108",
+      "flag": "🇦🇪",
+      "isp": "Oracle",
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=chrome&path=%2F&security=false&type=ws#🇦🇪 United Arab Emirates | Oracle 5",
+      "latency_ms": 199,
+      "name": "🇦🇪 United Arab Emirates | Oracle 5",
+      "speed_kbps": 497.8
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-11-30 16:56:43",
-  "total_checked": 3,
-  "working_count": 2
+  "timestamp": "2026-12-01 09:53:57",
+  "total_checked": 27,
+  "working_count": 26
 }
