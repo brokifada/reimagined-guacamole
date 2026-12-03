@@ -1,27 +1,27 @@
 {
   "countries": {
-    "AE": {
+    "SE": {
       "count": 1,
-      "flag": "🇦🇪",
-      "name": "United Arab Emirates"
+      "flag": "🇸🇪",
+      "name": "Sweden"
     }
   },
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
   "keys": [
     {
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "exit_ip": "84.235.244.108",
-      "flag": "🇦🇪",
-      "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 1",
-      "latency_ms": 214,
-      "name": "🇦🇪 United Arab Emirates | Oracle 1",
-      "speed_kbps": 183.9
+      "country": "Sweden",
+      "country_code": "SE",
+      "exit_ip": "136.148.211.30",
+      "flag": "🇸🇪",
+      "isp": "Hostup AB",
+      "key": "vless://89424034-d8de-4173-98b6-ef0a85b8c98f@f3bca5t.se5.h1clayd.shop:443?encryption=none&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&security=reality&sid=7a1d77c38b46e553&sni=f3bca5t.se5.h1clayd.shop&spx=%2F&type=tcp&fp=safari#🇸🇪 Sweden | Hostup AB 1",
+      "latency_ms": 115,
+      "name": "🇸🇪 Sweden | Hostup AB 1",
+      "speed_kbps": 823.6
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-02 08:05:34",
-  "total_checked": 3,
+  "timestamp": "2026-12-03 12:38:07",
+  "total_checked": 1,
   "working_count": 1
 }
