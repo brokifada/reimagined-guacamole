@@ -5,5 +5,5 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HuPCfh6ogQm9iaVZQTiDigJQgU3dlZGVuCuKaoSAyINC/0YDQvtCy0LXRgNC10L3QvdGL0YUg0YHQtdGA0LLQtdGA0L7Qsg==
 
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 1
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f3bca5t.se5.hopnode.icu:443/?type=tcp&encryption=none&flow=&sni=f3bca5t.se5.hopnode.icu&fp=firefox&security=reality&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&sid=7a1d77c38b46e553#🇸🇪 Sweden | Hostup AB 2
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@45.86.158.103:443?type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&sni=0ec80ag.se-p1.hopnode.icu&mode=gun&serviceName=cc7ad600b3af#🇸🇪 Sweden | Hostup AB 1
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 2

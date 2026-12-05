@@ -1,7 +1,7 @@
 {
   "countries": {
     "AE": {
-      "count": 3,
+      "count": 1,
       "flag": "🇦🇪",
       "name": "United Arab Emirates"
     },
@@ -14,11 +14,6 @@
       "count": 2,
       "flag": "🇸🇪",
       "name": "Sweden"
-    },
-    "XX": {
-      "count": 1,
-      "flag": "🌍",
-      "name": "Unknown"
     }
   },
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
@@ -26,13 +21,13 @@
     {
       "country": "Sweden",
       "country_code": "SE",
-      "exit_ip": "136.148.211.30",
+      "exit_ip": "136.148.219.35",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 2",
-      "latency_ms": 445,
+      "key": "vless://400a220c-4092-4a6c-96e5-55d63d88eb67@45.86.158.103:443?type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&sni=0ec80ag.se-p1.hopnode.icu&mode=gun&serviceName=cc7ad600b3af#🇸🇪 Sweden | Hostup AB 2",
+      "latency_ms": 117,
       "name": "🇸🇪 Sweden | Hostup AB 2",
-      "speed_kbps": 996.4
+      "speed_kbps": 244.2
     },
     {
       "country": "Sweden",
@@ -40,10 +35,10 @@
       "exit_ip": "136.148.211.30",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f3bca5t.se5.hopnode.icu:443/?type=tcp&encryption=none&flow=&sni=f3bca5t.se5.hopnode.icu&fp=firefox&security=reality&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&sid=7a1d77c38b46e553#🇸🇪 Sweden | Hostup AB 5",
-      "latency_ms": 446,
-      "name": "🇸🇪 Sweden | Hostup AB 5",
-      "speed_kbps": 795.1
+      "key": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 6",
+      "latency_ms": 285,
+      "name": "🇸🇪 Sweden | Hostup AB 6",
+      "speed_kbps": 1171.7
     },
     {
       "country": "United Arab Emirates",
@@ -51,32 +46,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 3",
-      "latency_ms": 186,
-      "name": "🇦🇪 United Arab Emirates | Oracle 3",
-      "speed_kbps": 167.3
-    },
-    {
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "exit_ip": "84.235.244.108",
-      "flag": "🇦🇪",
-      "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&packet-encoding=xudp&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 5",
-      "latency_ms": 187,
-      "name": "🇦🇪 United Arab Emirates | Oracle 5",
-      "speed_kbps": 199.5
-    },
-    {
-      "country": "United Arab Emirates",
-      "country_code": "AE",
-      "exit_ip": "84.235.244.108",
-      "flag": "🇦🇪",
-      "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=unsafe&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 14",
-      "latency_ms": 1215,
-      "name": "🇦🇪 United Arab Emirates | Oracle 14",
-      "speed_kbps": 347.3
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&fp=chrome&type=ws&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 9",
+      "latency_ms": 182,
+      "name": "🇦🇪 United Arab Emirates | Oracle 9",
+      "speed_kbps": 362.1
     },
     {
       "country": "Saudi Arabia",
@@ -85,24 +58,13 @@
       "flag": "🌍",
       "isp": "Oracle",
       "key": "vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🌍 Saudi Arabia | Oracle 1",
-      "latency_ms": 194,
+      "latency_ms": 178,
       "name": "🌍 Saudi Arabia | Oracle 1",
-      "speed_kbps": 731.5
-    },
-    {
-      "country": "Unknown",
-      "country_code": "XX",
-      "exit_ip": "2.59.183.167",
-      "flag": "🌍",
-      "isp": "Unknown",
-      "key": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?encryption=none&fp=firefox&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4&security=reality&sni=www.samsung.com&type=tcp#🇳🇱 The Netherlands | Serva ONE LTD 1",
-      "latency_ms": 133,
-      "name": "🇳🇱 The Netherlands | Serva ONE LTD ",
-      "speed_kbps": 787.6
+      "speed_kbps": 630.4
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-05 02:39:43",
-  "total_checked": 12,
-  "working_count": 7
+  "timestamp": "2026-12-05 14:22:28",
+  "total_checked": 6,
+  "working_count": 4
 }
