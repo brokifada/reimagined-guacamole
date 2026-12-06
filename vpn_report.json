@@ -6,7 +6,7 @@
       "name": "United Arab Emirates"
     },
     "FR": {
-      "count": 2,
+      "count": 7,
       "flag": "🇫🇷",
       "name": "France"
     },
@@ -21,7 +21,7 @@
       "name": "Saudi Arabia"
     },
     "SE": {
-      "count": 7,
+      "count": 5,
       "flag": "🇸🇪",
       "name": "Sweden"
     }
@@ -31,13 +31,13 @@
     {
       "country": "Sweden",
       "country_code": "SE",
-      "exit_ip": "136.148.219.35",
+      "exit_ip": "136.148.222.253",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://400a220c-4092-4a6c-96e5-55d63d88eb67@136.148.213.89:443?encryption=none&type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sni=0ec80ag.se-p1.hopnode.icu&sid=95f0026670f74aee&serviceName=cc7ad600b3af#🇸🇪 Sweden | Hostup AB 1",
-      "latency_ms": 99,
-      "name": "🇸🇪 Sweden | Hostup AB 1",
-      "speed_kbps": 1530.9
+      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&security=tls&sni=sebocu.karzino-connected.com&fp=firefox&packetEncoding=xudp#🇸🇪 Sweden | Hostup AB 8",
+      "latency_ms": 179,
+      "name": "🇸🇪 Sweden | Hostup AB 8",
+      "speed_kbps": 436.7
     },
     {
       "country": "Sweden",
@@ -45,21 +45,10 @@
       "exit_ip": "136.148.222.253",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&type=tcp&security=tls&sni=sebocu.karzino-connected.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision#🇸🇪 Sweden | Hostup AB 7",
-      "latency_ms": 133,
-      "name": "🇸🇪 Sweden | Hostup AB 7",
-      "speed_kbps": 620.5
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.222.253",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&security=tls&sni=sebocu.karzino-connected.com&fp=firefox&packetEncoding=xudp#🇸🇪 Sweden | Hostup AB 3",
-      "latency_ms": 135,
+      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&type=tcp&security=tls&sni=sebocu.karzino-connected.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision#🇸🇪 Sweden | Hostup AB 3",
+      "latency_ms": 183,
       "name": "🇸🇪 Sweden | Hostup AB 3",
-      "speed_kbps": 620.4
+      "speed_kbps": 447.9
     },
     {
       "country": "Sweden",
@@ -67,32 +56,21 @@
       "exit_ip": "136.148.222.253",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&security=tls&sni=sebocu.karzino-connected.com&alpn=h2,http/1.1&fp=firefox&packetEncoding=xudp#🇸🇪 Sweden | Hostup AB 5",
-      "latency_ms": 142,
-      "name": "🇸🇪 Sweden | Hostup AB 5",
-      "speed_kbps": 642.7
+      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=sebocu.karzino-connected.com&type=tcp#🇸🇪 Sweden | Hostup AB 16",
+      "latency_ms": 188,
+      "name": "🇸🇪 Sweden | Hostup AB 16",
+      "speed_kbps": 434.6
     },
     {
       "country": "Sweden",
       "country_code": "SE",
-      "exit_ip": "136.148.219.35",
+      "exit_ip": "136.148.222.253",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://400a220c-4092-4a6c-96e5-55d63d88eb67@0ec80ag.se-p1.hopnode.icu:443?encryption=none&security=reality&sni=0ec80ag.se-p1.hopnode.icu&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&type=grpc&serviceName=cc7ad600b3af&packetEncoding=xudp#🇸🇪 Sweden | Hostup AB 14",
-      "latency_ms": 223,
-      "name": "🇸🇪 Sweden | Hostup AB 14",
-      "speed_kbps": 699.8
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.219.35",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://400a220c-4092-4a6c-96e5-55d63d88eb67@0ec80ag.se-p1.hopnode.icu:443?encryption=none&type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sni=0ec80ag.se-p1.hopnode.icu&sid=95f0026670f74aee&serviceName=cc7ad600b3af#🇸🇪 Sweden | Hostup AB 12",
-      "latency_ms": 228,
-      "name": "🇸🇪 Sweden | Hostup AB 12",
-      "speed_kbps": 630.8
+      "key": "vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&security=tls&sni=sebocu.karzino-connected.com&alpn=h2,http/1.1&fp=firefox&packetEncoding=xudp#🇸🇪 Sweden | Hostup AB 9",
+      "latency_ms": 189,
+      "name": "🇸🇪 Sweden | Hostup AB 9",
+      "speed_kbps": 334.4
     },
     {
       "country": "Sweden",
@@ -100,32 +78,10 @@
       "exit_ip": "136.148.211.30",
       "flag": "🇸🇪",
       "isp": "Hostup AB",
-      "key": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 8",
-      "latency_ms": 245,
-      "name": "🇸🇪 Sweden | Hostup AB 8",
-      "speed_kbps": 1171.8
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "exit_ip": "185.181.61.35",
-      "flag": "🇳🇴",
-      "isp": "TERRAHOST",
-      "key": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=no1.nfnpx.online&fp=edge&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%2210-20%22%2C%22length%22%3A%2250-100%22%2C%22packets%22%3A%221-3%22%2C%22maxSplit%22%3A%22100-200%22%7D%7D%5D%7D#🇳🇴 Norway | TERRAHOST 2",
-      "latency_ms": 92,
-      "name": "🇳🇴 Norway | TERRAHOST 2",
-      "speed_kbps": 1328.9
-    },
-    {
-      "country": "Norway",
-      "country_code": "NO",
-      "exit_ip": "185.181.61.35",
-      "flag": "🇳🇴",
-      "isp": "TERRAHOST",
-      "key": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?encryption=none&type=tcp&security=reality&fp=firefox&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sni=no1.nfnpx.online&sid=80658c8c412c90a1&flow=xtls-rprx-vision#🇳🇴 Norway | TERRAHOST 3",
-      "latency_ms": 93,
-      "name": "🇳🇴 Norway | TERRAHOST 3",
-      "speed_kbps": 1343.0
+      "key": "vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@f1a8d9g.se5.hopnode.icu:443?type=grpc&security=reality&serviceName=5cf02f416c89&sni=f1a8d9g.se5.hopnode.icu&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&sid=4a77484861415543&spx=%2F&encryption=none#🇸🇪 Sweden | Hostup AB 12",
+      "latency_ms": 602,
+      "name": "🇸🇪 Sweden | Hostup AB 12",
+      "speed_kbps": 885.4
     },
     {
       "country": "Norway",
@@ -134,20 +90,64 @@
       "flag": "🇳🇴",
       "isp": "TERRAHOST",
       "key": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?security=reality&encryption=none&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=no1.nfnpx.online&sid=80658c8c412c90a1#🇳🇴 Norway | TERRAHOST 1",
-      "latency_ms": 94,
+      "latency_ms": 148,
       "name": "🇳🇴 Norway | TERRAHOST 1",
-      "speed_kbps": 1314.9
+      "speed_kbps": 841.5
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "exit_ip": "185.181.61.35",
+      "flag": "🇳🇴",
+      "isp": "TERRAHOST",
+      "key": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?encryption=none&type=tcp&security=reality&fp=firefox&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sni=no1.nfnpx.online&sid=80658c8c412c90a1&flow=xtls-rprx-vision#🇳🇴 Norway | TERRAHOST 3",
+      "latency_ms": 150,
+      "name": "🇳🇴 Norway | TERRAHOST 3",
+      "speed_kbps": 840.6
+    },
+    {
+      "country": "Norway",
+      "country_code": "NO",
+      "exit_ip": "185.181.61.35",
+      "flag": "🇳🇴",
+      "isp": "TERRAHOST",
+      "key": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@185.181.61.35:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=no1.nfnpx.online&fp=edge&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%2210-20%22%2C%22length%22%3A%2250-100%22%2C%22packets%22%3A%221-3%22%2C%22maxSplit%22%3A%22100-200%22%7D%7D%5D%7D#🇳🇴 Norway | TERRAHOST 4",
+      "latency_ms": 152,
+      "name": "🇳🇴 Norway | TERRAHOST 4",
+      "speed_kbps": 845.2
     },
     {
       "country": "France",
       "country_code": "FR",
-      "exit_ip": "77.216.141.104",
+      "exit_ip": "77.216.138.73",
       "flag": "🇫🇷",
       "isp": "Tele2 Sverige AB",
-      "key": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&alpn=h2,http/1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 2",
-      "latency_ms": 94,
+      "key": "trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=v.bitfabric.cam#🇫🇷 France | Tele2 Sverige AB 3",
+      "latency_ms": 149,
+      "name": "🇫🇷 France | Tele2 Sverige AB 3",
+      "speed_kbps": 142.9
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "exit_ip": "77.216.138.73",
+      "flag": "🇫🇷",
+      "isp": "Tele2 Sverige AB",
+      "key": "trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&sni=v.bitfabric.cam&alpn=h2,http/1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 2",
+      "latency_ms": 150,
       "name": "🇫🇷 France | Tele2 Sverige AB 2",
-      "speed_kbps": 811.6
+      "speed_kbps": 130.3
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "exit_ip": "77.216.138.73",
+      "flag": "🇫🇷",
+      "isp": "Tele2 Sverige AB",
+      "key": "trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?type=tcp&security=tls&sni=v.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1#🇫🇷 France | Tele2 Sverige AB 5",
+      "latency_ms": 153,
+      "name": "🇫🇷 France | Tele2 Sverige AB 5",
+      "speed_kbps": 133.7
     },
     {
       "country": "France",
@@ -155,10 +155,43 @@
       "exit_ip": "77.216.141.104",
       "flag": "🇫🇷",
       "isp": "Tele2 Sverige AB",
-      "key": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&alpn=h2%2Chttp%2F1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 1",
-      "latency_ms": 96,
+      "key": "trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&alpn=h2,http/1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 1",
+      "latency_ms": 167,
       "name": "🇫🇷 France | Tele2 Sverige AB 1",
-      "speed_kbps": 774.3
+      "speed_kbps": 437.1
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "exit_ip": "77.216.138.73",
+      "flag": "🇫🇷",
+      "isp": "Tele2 Sverige AB",
+      "key": "vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@net-v.bitfabric.cam:443?encryption=none&host=net-v.bitfabric.cam&path=%2Fc97ad0fae176&security=tls&type=ws&sni=net-v.bitfabric.cam&fp=chrome&alpn=http%2F1.1#🇫🇷 France | Tele2 Sverige AB 6",
+      "latency_ms": 231,
+      "name": "🇫🇷 France | Tele2 Sverige AB 6",
+      "speed_kbps": 268.2
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "exit_ip": "77.216.138.73",
+      "flag": "🇫🇷",
+      "isp": "Tele2 Sverige AB",
+      "key": "trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?alpn=h2%2Chttp%2F1.1&fp=chrome&security=tls&sni=v.bitfabric.cam&type=tcp#🇫🇷 France | Tele2 Sverige AB 4",
+      "latency_ms": 314,
+      "name": "🇫🇷 France | Tele2 Sverige AB 4",
+      "speed_kbps": 127.9
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "exit_ip": "77.216.141.104",
+      "flag": "🇫🇷",
+      "isp": "Tele2 Sverige AB",
+      "key": "vless://d1d12809-0eac-4599-a7e4-120379b08991@net-v2.bitfabric.cam:443?encryption=none&host=net-v2.bitfabric.cam&path=%2Faae83ad1a870&security=tls&type=ws&sni=net-v2.bitfabric.cam&fp=chrome&alpn=http%2F1.1#🇫🇷 France | Tele2 Sverige AB 7",
+      "latency_ms": 359,
+      "name": "🇫🇷 France | Tele2 Sverige AB 7",
+      "speed_kbps": 580.5
     },
     {
       "country": "United Arab Emirates",
@@ -166,10 +199,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&packet-encoding=xudp&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🌍 Unknown | Unknown 172",
-      "latency_ms": 171,
-      "name": "🌍 Unknown | Unknown 172",
-      "speed_kbps": 559.9
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&packet-encoding=xudp&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 13",
+      "latency_ms": 217,
+      "name": "🇦🇪 United Arab Emirates | Oracle 13",
+      "speed_kbps": 140.1
     },
     {
       "country": "United Arab Emirates",
@@ -177,10 +210,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?encryption=none&host=uae.unixzone.us&path=/&security=none&type=ws#🌍 Unknown | Unknown 152",
-      "latency_ms": 172,
-      "name": "🌍 Unknown | Unknown 152",
-      "speed_kbps": 361.3
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=unsafe&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 3",
+      "latency_ms": 220,
+      "name": "🇦🇪 United Arab Emirates | Oracle 3",
+      "speed_kbps": 455.1
     },
     {
       "country": "United Arab Emirates",
@@ -188,10 +221,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 5",
-      "latency_ms": 179,
-      "name": "🇦🇪 United Arab Emirates | Oracle 5",
-      "speed_kbps": 571.3
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 8",
+      "latency_ms": 221,
+      "name": "🇦🇪 United Arab Emirates | Oracle 8",
+      "speed_kbps": 215.5
     },
     {
       "country": "United Arab Emirates",
@@ -199,10 +232,10 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?type=ws&path=%252F&host=uae.unixzone.us#🇦🇪 United Arab Emirates | Oracle 6",
-      "latency_ms": 1191,
-      "name": "🇦🇪 United Arab Emirates | Oracle 6",
-      "speed_kbps": 210.1
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&packetEncoding=xudp&sni=uae.unixzone.us#🇦🇪 United Arab Emirates | Oracle 16",
+      "latency_ms": 239,
+      "name": "🇦🇪 United Arab Emirates | Oracle 16",
+      "speed_kbps": 449.8
     },
     {
       "country": "Saudi Arabia",
@@ -211,13 +244,13 @@
       "flag": "🌍",
       "isp": "Oracle",
       "key": "vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🌍 Saudi Arabia | Oracle 1",
-      "latency_ms": 161,
+      "latency_ms": 232,
       "name": "🌍 Saudi Arabia | Oracle 1",
-      "speed_kbps": 769.7
+      "speed_kbps": 647.5
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-05 22:31:29",
-  "total_checked": 21,
-  "working_count": 17
+  "timestamp": "2026-12-06 06:24:17",
+  "total_checked": 22,
+  "working_count": 20
 }
