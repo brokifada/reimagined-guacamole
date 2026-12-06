@@ -3,12 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+QtiBCb2JpVlBOIExpdGUg4oCUIFJVIERFIEZSIEZJINCR0LDQu9GC0LjQutCwCvCfjI0g0KHQtdGA0LLQtdGA0Ysg0L/QviDQstGB0LXQvNGDINC80LjRgNGD
+#announce: base64:8J+QtiBCb2JpVlBOIExpdGUg4oCUIFJVIERFIEZSIEZJINCR0LDQu9GC0LjQutCwCuKtkCDQm9GD0YfRiNC40LUg0YHQtdGA0LLQtdGA0Ysg0LTQu9GPINGC0LXQsdGP
 
-trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=v.bitfabric.cam#🇫🇷 France | Tele2 Sverige AB 1
+vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@net-v.bitfabric.cam:443?encryption=none&host=net-v.bitfabric.cam&path=%2Fc97ad0fae176&security=tls&type=ws&sni=net-v.bitfabric.cam&fp=chrome&alpn=http%2F1.1#🇫🇷 France | Tele2 Sverige AB 1
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&sni=v.bitfabric.cam&alpn=h2,http/1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 2
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?type=tcp&security=tls&sni=v.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1#🇫🇷 France | Tele2 Sverige AB 3
-trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&alpn=h2,http/1.1&fp=firefox#🇫🇷 France | Tele2 Sverige AB 4
-vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@net-v.bitfabric.cam:443?encryption=none&host=net-v.bitfabric.cam&path=%2Fc97ad0fae176&security=tls&type=ws&sni=net-v.bitfabric.cam&fp=chrome&alpn=http%2F1.1#🇫🇷 France | Tele2 Sverige AB 5
-trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?alpn=h2%2Chttp%2F1.1&fp=chrome&security=tls&sni=v.bitfabric.cam&type=tcp#🇫🇷 France | Tele2 Sverige AB 6
-vless://d1d12809-0eac-4599-a7e4-120379b08991@net-v2.bitfabric.cam:443?encryption=none&host=net-v2.bitfabric.cam&path=%2Faae83ad1a870&security=tls&type=ws&sni=net-v2.bitfabric.cam&fp=chrome&alpn=http%2F1.1#🇫🇷 France | Tele2 Sverige AB 7
