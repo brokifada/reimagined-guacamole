@@ -1,109 +1,38 @@
 {
   "countries": {
-    "SE": {
-      "count": 6,
-      "flag": "🇸🇪",
-      "name": "Sweden"
-    },
-    "XX": {
+    "FI": {
       "count": 2,
-      "flag": "🌍",
-      "name": "Unknown"
+      "flag": "🇫🇮",
+      "name": "Finland"
     }
   },
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
   "keys": [
     {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&security=reality&sid=a712c20c9ae9fc24&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#🇸🇪 Sweden | Hostup AB 11",
-      "latency_ms": 127,
-      "name": "🇸🇪 Sweden | Hostup AB 11",
-      "speed_kbps": 425.1
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://e14f76fa-1f8b-405b-a03f-ba8a9ab896ea@84.75.64.118:443?security=reality&sni=e9cc2et.se3.hopnode.icu&fp=firefox&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇸🇪 Sweden | Hostup AB 14",
-      "latency_ms": 132,
-      "name": "🇸🇪 Sweden | Hostup AB 14",
-      "speed_kbps": 359.9
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#🇸🇪 Sweden | Hostup AB 3",
-      "latency_ms": 134,
-      "name": "🇸🇪 Sweden | Hostup AB 3",
-      "speed_kbps": 447.5
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#🇸🇪 Sweden | Hostup AB 12",
-      "latency_ms": 135,
-      "name": "🇸🇪 Sweden | Hostup AB 12",
-      "speed_kbps": 445.8
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://69c4d58e-b232-4668-97d7-b43d96b739fb@84.75.64.143:443?security=reality&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇸🇪 Sweden | Hostup AB 1",
-      "latency_ms": 138,
-      "name": "🇸🇪 Sweden | Hostup AB 1",
-      "speed_kbps": 401.4
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "exit_ip": "136.148.221.96",
-      "flag": "🇸🇪",
-      "isp": "Hostup AB",
-      "key": "vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?security=reality&type=tcp&packetEncoding=none&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=a712c20c9ae9fc24&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8#🇸🇪 Sweden | Hostup AB 9",
-      "latency_ms": 167,
-      "name": "🇸🇪 Sweden | Hostup AB 9",
-      "speed_kbps": 344.4
-    },
-    {
-      "country": "Unknown",
-      "country_code": "XX",
+      "country": "Finland",
+      "country_code": "FI",
       "exit_ip": "77.83.247.149",
-      "flag": "🌍",
-      "isp": "Unknown",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 6",
-      "latency_ms": 138,
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 4",
+      "latency_ms": 104,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 376.0
+      "speed_kbps": 478.1
     },
     {
-      "country": "Unknown",
-      "country_code": "XX",
+      "country": "Finland",
+      "country_code": "FI",
       "exit_ip": "77.83.247.149",
-      "flag": "🌍",
-      "isp": "Unknown",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 5",
-      "latency_ms": 141,
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 6",
+      "latency_ms": 113,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 393.0
+      "speed_kbps": 930.7
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-10 20:49:53",
-  "total_checked": 12,
-  "working_count": 8
+  "timestamp": "2026-12-11 14:07:50",
+  "total_checked": 19,
+  "working_count": 2
 }
