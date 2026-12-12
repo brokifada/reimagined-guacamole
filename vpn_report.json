@@ -1,7 +1,7 @@
 {
   "countries": {
     "FI": {
-      "count": 2,
+      "count": 7,
       "flag": "🇫🇮",
       "name": "Finland"
     }
@@ -14,10 +14,10 @@
       "exit_ip": "77.83.247.149",
       "flag": "🇫🇮",
       "isp": "Oy Crea Nova Hosting S...",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 4",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 4",
       "latency_ms": 104,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 478.1
+      "speed_kbps": 155.1
     },
     {
       "country": "Finland",
@@ -25,14 +25,69 @@
       "exit_ip": "77.83.247.149",
       "flag": "🇫🇮",
       "isp": "Oy Crea Nova Hosting S...",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 6",
-      "latency_ms": 113,
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 1",
+      "latency_ms": 105,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 930.7
+      "speed_kbps": 187.6
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram—V2ray_confiig—V2ray_confiig—V2ray_confiig—V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 8",
+      "latency_ms": 106,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 162.0
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 7",
+      "latency_ms": 108,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 917.6
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 2",
+      "latency_ms": 111,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 930.0
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=%2F%3FTelegram%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig%E2%80%94V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 5",
+      "latency_ms": 114,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 928.3
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 10",
+      "latency_ms": 119,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 963.2
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-11 14:07:50",
-  "total_checked": 19,
-  "working_count": 2
+  "timestamp": "2026-12-12 07:39:51",
+  "total_checked": 9,
+  "working_count": 7
 }
