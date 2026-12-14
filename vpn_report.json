@@ -1,9 +1,19 @@
 {
   "countries": {
     "FI": {
-      "count": 1,
+      "count": 4,
       "flag": "🇫🇮",
       "name": "Finland"
+    },
+    "SA": {
+      "count": 1,
+      "flag": "🌍",
+      "name": "Saudi Arabia"
+    },
+    "XX": {
+      "count": 1,
+      "flag": "🌍",
+      "name": "Unknown"
     }
   },
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
@@ -14,14 +24,69 @@
       "exit_ip": "77.83.247.149",
       "flag": "🇫🇮",
       "isp": "Oy Crea Nova Hosting S...",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 9",
-      "latency_ms": 102,
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 5",
+      "latency_ms": 124,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 480.7
+      "speed_kbps": 180.5
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&security=reality&sid=1b430b2d&sni=www.cloudflare.com&type=tcp#🇫🇮 Finland | Oy Crea Nova Hosting S... 6",
+      "latency_ms": 134,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 152.9
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 4",
+      "latency_ms": 135,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 181.0
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 2",
+      "latency_ms": 136,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 152.3
+    },
+    {
+      "country": "Saudi Arabia",
+      "country_code": "SA",
+      "exit_ip": "81.208.170.142",
+      "flag": "🌍",
+      "isp": "Oracle",
+      "key": "vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🌍 Saudi Arabia | Oracle 1",
+      "latency_ms": 181,
+      "name": "🌍 Saudi Arabia | Oracle 1",
+      "speed_kbps": 703.8
+    },
+    {
+      "country": "Unknown",
+      "country_code": "XX",
+      "exit_ip": "2.59.183.167",
+      "flag": "🌍",
+      "isp": "Unknown",
+      "key": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?encryption=none&fp=&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4&security=reality&sid=a1b2c3d4&sni=www.samsung.com&type=tcp#🇳🇱 The Netherlands | Serva ONE LTD 1",
+      "latency_ms": 103,
+      "name": "🇳🇱 The Netherlands | Serva ONE LTD ",
+      "speed_kbps": 1045.1
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-13 20:00:06",
-  "total_checked": 2,
-  "working_count": 1
+  "timestamp": "2026-12-14 09:09:26",
+  "total_checked": 10,
+  "working_count": 6
 }
