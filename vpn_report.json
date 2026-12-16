@@ -1,24 +1,14 @@
 {
   "countries": {
     "AE": {
-      "count": 2,
+      "count": 3,
       "flag": "🇦🇪",
       "name": "United Arab Emirates"
     },
     "FI": {
-      "count": 1,
+      "count": 9,
       "flag": "🇫🇮",
       "name": "Finland"
-    },
-    "LT": {
-      "count": 3,
-      "flag": "🇱🇹",
-      "name": "Lithuania"
-    },
-    "LV": {
-      "count": 2,
-      "flag": "🇱🇻",
-      "name": "Latvia"
     },
     "SA": {
       "count": 1,
@@ -29,11 +19,6 @@
       "count": 1,
       "flag": "🇸🇪",
       "name": "Sweden"
-    },
-    "XX": {
-      "count": 1,
-      "flag": "🌍",
-      "name": "Unknown"
     }
   },
   "description": "🔒 Bobi VPN — строго перепроверенные серверы\n⚡ Только реально работающие ключи",
@@ -44,10 +29,98 @@
       "exit_ip": "77.83.247.149",
       "flag": "🇫🇮",
       "isp": "Oy Crea Nova Hosting S...",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&security=reality&sid=1b430b2d&sni=www.cloudflare.com&type=tcp#🇫🇮 Finland | Oy Crea Nova Hosting S... 12",
-      "latency_ms": 119,
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 1",
+      "latency_ms": 103,
       "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 192.3
+      "speed_kbps": 1014.7
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&security=reality&sid=1b430b2d&sni=www.cloudflare.com&type=tcp#🇫🇮 Finland | Oy Crea Nova Hosting S... 12",
+      "latency_ms": 104,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 933.1
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 3",
+      "latency_ms": 106,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 912.2
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 2",
+      "latency_ms": 107,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 990.6
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 6",
+      "latency_ms": 113,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 183.1
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 7",
+      "latency_ms": 114,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 947.1
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 5",
+      "latency_ms": 115,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 982.0
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 4",
+      "latency_ms": 117,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 919.4
+    },
+    {
+      "country": "Finland",
+      "country_code": "FI",
+      "exit_ip": "77.83.247.149",
+      "flag": "🇫🇮",
+      "isp": "Oy Crea Nova Hosting S...",
+      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=%2F%3Ftelegramplanb_netplanb_netplanb_netplanb_net&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 9",
+      "latency_ms": 120,
+      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
+      "speed_kbps": 998.5
     },
     {
       "country": "Sweden",
@@ -56,64 +129,9 @@
       "flag": "🇸🇪",
       "isp": "Hostup AB",
       "key": "vless://90b92c89-a06d-4e83-8ea9-75f95bdb3824@109.66.98.59:443?flow=xtls-rprx-vision&security=reality&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174#🇸🇪 Sweden | Hostup AB 11",
-      "latency_ms": 110,
+      "latency_ms": 105,
       "name": "🇸🇪 Sweden | Hostup AB 11",
-      "speed_kbps": 968.8
-    },
-    {
-      "country": "Lithuania",
-      "country_code": "LT",
-      "exit_ip": "195.238.126.20",
-      "flag": "🇱🇹",
-      "isp": "Melbikomas UAB",
-      "key": "ss://YWVzLTI1Ni1jZmI6eGF1cE1VdmhwdHd4ZERVZw@195.238.126.20:9012#🇱🇹 Lithuania | Melbikomas UAB 1",
-      "latency_ms": 122,
-      "name": "🇱🇹 Lithuania | Melbikomas UAB 1",
-      "speed_kbps": 988.6
-    },
-    {
-      "country": "Lithuania",
-      "country_code": "LT",
-      "exit_ip": "195.238.126.20",
-      "flag": "🇱🇹",
-      "isp": "Melbikomas UAB",
-      "key": "ss://YWVzLTI1Ni1jZmI6VWtYUnNYdlI2YnVETUcyWQ@195.238.126.20:9001#🇱🇹 Lithuania | Melbikomas UAB 6",
-      "latency_ms": 130,
-      "name": "🇱🇹 Lithuania | Melbikomas UAB 6",
-      "speed_kbps": 947.4
-    },
-    {
-      "country": "Lithuania",
-      "country_code": "LT",
-      "exit_ip": "195.238.126.20",
-      "flag": "🇱🇹",
-      "isp": "Melbikomas UAB",
-      "key": "ss://YWVzLTI1Ni1jZmI6bXdnUmc5aFJxM2I0UW53Yg@195.238.126.20:9068#🇱🇹 Lithuania | Melbikomas UAB 2",
-      "latency_ms": 139,
-      "name": "🇱🇹 Lithuania | Melbikomas UAB 2",
-      "speed_kbps": 1016.6
-    },
-    {
-      "country": "Latvia",
-      "country_code": "LV",
-      "exit_ip": "185.135.86.175",
-      "flag": "🇱🇻",
-      "isp": "Melbikomas UAB",
-      "key": "ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ==@185.135.86.175:9033#🇱🇻 Latvia | Melbikomas UAB 1",
-      "latency_ms": 126,
-      "name": "🇱🇻 Latvia | Melbikomas UAB 1",
-      "speed_kbps": 973.2
-    },
-    {
-      "country": "Latvia",
-      "country_code": "LV",
-      "exit_ip": "185.135.86.175",
-      "flag": "🇱🇻",
-      "isp": "Melbikomas UAB",
-      "key": "ss://YWVzLTI1Ni1jZmI6cnBnYk5uVTlyRERVNGFXWg@185.135.86.175:9094#🇱🇻 Latvia | Melbikomas UAB 2",
-      "latency_ms": 134,
-      "name": "🇱🇻 Latvia | Melbikomas UAB 2",
-      "speed_kbps": 937.6
+      "speed_kbps": 199.7
     },
     {
       "country": "United Arab Emirates",
@@ -122,9 +140,9 @@
       "flag": "🇦🇪",
       "isp": "Oracle",
       "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&packet-encoding=xudp&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 3",
-      "latency_ms": 177,
+      "latency_ms": 172,
       "name": "🇦🇪 United Arab Emirates | Oracle 3",
-      "speed_kbps": 524.2
+      "speed_kbps": 266.2
     },
     {
       "country": "United Arab Emirates",
@@ -132,10 +150,21 @@
       "exit_ip": "84.235.244.108",
       "flag": "🇦🇪",
       "isp": "Oracle",
-      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 6",
-      "latency_ms": 178,
-      "name": "🇦🇪 United Arab Emirates | Oracle 6",
-      "speed_kbps": 557.8
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&security=false&fp=chrome&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🌍 Unknown | Unknown 162",
+      "latency_ms": 173,
+      "name": "🌍 Unknown | Unknown 162",
+      "speed_kbps": 258.0
+    },
+    {
+      "country": "United Arab Emirates",
+      "country_code": "AE",
+      "exit_ip": "84.235.244.108",
+      "flag": "🇦🇪",
+      "isp": "Oracle",
+      "key": "vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=/&host=uae.unixzone.us&packetEncoding=xudp&encryption=none#🇦🇪 United Arab Emirates | Oracle 10",
+      "latency_ms": 203,
+      "name": "🇦🇪 United Arab Emirates | Oracle 10",
+      "speed_kbps": 251.4
     },
     {
       "country": "Saudi Arabia",
@@ -144,24 +173,13 @@
       "flag": "🌍",
       "isp": "Oracle",
       "key": "vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?encryption=none&security=reality&sni=www.ebay.com&fp=chrome&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&sid=775eb6408888248e&type=grpc&mode=gun#🌍 Saudi Arabia | Oracle 1",
-      "latency_ms": 179,
+      "latency_ms": 173,
       "name": "🌍 Saudi Arabia | Oracle 1",
-      "speed_kbps": 666.3
-    },
-    {
-      "country": "Unknown",
-      "country_code": "XX",
-      "exit_ip": "77.83.247.149",
-      "flag": "🌍",
-      "isp": "Unknown",
-      "key": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#🇫🇮 Finland | Oy Crea Nova Hosting S... 5",
-      "latency_ms": 138,
-      "name": "🇫🇮 Finland | Oy Crea Nova Hosting S",
-      "speed_kbps": 842.4
+      "speed_kbps": 689.5
     }
   ],
   "name": "🦊 Bobi VPN (Re-checked)",
-  "timestamp": "2026-12-15 07:40:31",
-  "total_checked": 21,
-  "working_count": 11
+  "timestamp": "2026-12-16 04:56:29",
+  "total_checked": 18,
+  "working_count": 14
 }
